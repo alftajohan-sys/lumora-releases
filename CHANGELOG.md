@@ -1,5 +1,9 @@
 # Lumora Windows x64 development builds
 
+## 0.2.1
+
+Drag the readings in the preview and release to apply. Dark and light settings, size and contrast options under More. When applied, minimizing or clicking X hides settings in the tray. Click the tray icon to restore or right-click to quit. Unsigned Windows test build.
+
 ## 0.2.0
 
 Preview and apply from one screen. Choose clock, processor and memory readings individually and position them in a corner. Preferences are stored in Lumora.ini. Open More for updates and rollback. This is an unsigned Windows test build.
