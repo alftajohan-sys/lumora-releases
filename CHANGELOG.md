@@ -1,5 +1,9 @@
 # Lumora Windows x64 development builds
 
+## 0.2.2
+
+Fix clipping during drag and partial refresh of desktop and preview readings. Unsigned Windows test build.
+
 ## 0.2.1
 
 Drag the readings in the preview and release to apply. Dark and light settings, size and contrast options under More. When applied, minimizing or clicking X hides settings in the tray. Click the tray icon to restore or right-click to quit. Unsigned Windows test build.
