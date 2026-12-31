@@ -1,5 +1,9 @@
 # Lumora Windows x64 development builds
 
+## 0.3.0
+
+Add pictures locally, switch thumbnails and remember readings per wallpaper. WebP requires Windows decoder support. Optional sign-in opens preview. Disable it before moving the folder or rolling back. Unsigned Windows test build, live testing pending.
+
 ## 0.2.2
 
 Fix clipping during drag and partial refresh of desktop and preview readings. Unsigned Windows test build.
