@@ -1,1 +1,1 @@
-f39bd3c9a4d99ab69a03774a1268ceffaaaeabc27fdd38be603f203017195874  Lumora-0.3.0-f39bd3c9a4d99ab6.exe
+be6df841ae5d8ebcc557ae8e2aec50e1a228a992651a693d9e4ef1ce998c22d0  Lumora-0.4.0-be6df841ae5d8ebc.exe

@@ -1,5 +1,9 @@
 # Lumora Windows x64 development builds
 
+## 0.4.0
+
+Choose Motion below Position for six optional effects with speed and intensity per picture. Animation pauses for fullscreen foreground apps. More includes a passive 20-second performance check. Windows testing pending. Unsigned developer build.
+
 ## 0.3.0
 
 Add pictures locally, switch thumbnails and remember readings per wallpaper. WebP requires Windows decoder support. Optional sign-in opens preview. Disable it before moving the folder or rolling back. Unsigned Windows test build, live testing pending.
