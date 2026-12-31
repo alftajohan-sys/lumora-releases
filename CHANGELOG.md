@@ -1,5 +1,9 @@
 # Lumora Windows x64 development builds
 
+## 0.4.1
+
+Render shooting stars and other particles at display size with antialiasing. More rotation steps for leaves and petals. Rain preserved. Unsigned Windows test build.
+
 ## 0.4.0
 
 Choose Motion below Position for six optional effects with speed and intensity per picture. Animation pauses for fullscreen foreground apps. More includes a passive 20-second performance check. Windows testing pending. Unsigned developer build.

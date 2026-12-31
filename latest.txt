@@ -1,1 +1,1 @@
-be6df841ae5d8ebcc557ae8e2aec50e1a228a992651a693d9e4ef1ce998c22d0  Lumora-0.4.0-be6df841ae5d8ebc.exe
+eaaeedb6b9b8a8725e9a36ca193554e587404bf8fa4fabe125219fe7673d7901  Lumora-0.4.1-eaaeedb6b9b8a872.exe
